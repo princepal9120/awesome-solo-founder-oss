@@ -216,6 +216,7 @@ Use agents to code, test, browse, inspect design, and run product workflows.
 | [CowAgent](https://github.com/zhayujie/CowAgent) | AI assistant and agent harness |
 || [CodeWhale](https://github.com/Hmbown/CodeWhale) | DeepSeek-first agentic coding terminal |
 || [Shiba](https://github.com/princepal9120/shiba) | Self-hosted AI coworker on Cloudflare — agentic coworker that runs alongside your team |
+| [Agent Barn](https://github.com/aai-labs/agent-barn) | Open-source (Apache-2.0) control plane for AI agents, self-hosted on your own Kubernetes with Helm |
 
 Playbook: [agent-assisted product build sprint](playbooks/agent-assisted-product-build-sprint.md)
 

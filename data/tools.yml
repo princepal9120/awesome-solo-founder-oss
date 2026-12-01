@@ -83,6 +83,11 @@ tools:
     category: starter-kit
     use: Next.js SaaS starter with in-app auth (no auth vendor), Stripe subscriptions, and teams
 
+  - name: Zelo
+    repo: https://github.com/JinPen-G/Zelo
+    category: starter-kit
+    use: MIT-licensed NestJS and React SaaS foundation with multi-tenancy, roles, subscriptions, and pluggable business cores
+
   - name: Payload
     repo: https://github.com/payloadcms/payload
     category: mvp-development

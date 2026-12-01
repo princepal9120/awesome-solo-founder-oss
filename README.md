@@ -162,6 +162,8 @@ Start with a product-shaped repo instead of a blank folder.
 | [XcodeBuildMCP iOS Template](https://github.com/getsentry/XcodeBuildMCP-iOS-Template) | iOS starter template for agent-assisted builds |
 | [MailKite SaaS Starter](https://github.com/mailkite/saas-startup) | Next.js SaaS starter with in-app auth (no auth vendor), Stripe subscriptions, and teams |
 
+| [Zelo](https://github.com/JinPen-G/Zelo) | MIT-licensed NestJS and React SaaS foundation with multi-tenancy, roles, subscriptions, and pluggable business cores |
+
 ## MVP development
 
 Build the first useful product slice.

@@ -352,6 +352,7 @@ Reduce launch risk before users, money, and customer data arrive.
 | [Bitwarden Clients](https://github.com/bitwarden/clients) | Password manager clients and CLI |
 | [Trail of Bits skills](https://github.com/trailofbits/skills) | Claude Code security research and audit skills |
 | [Documenso](https://github.com/documenso/documenso) | Open-source DocuSign alternative |
+| [yc-safe-captable-cli](https://github.com/hanzili/yc-safe-captable-cli) | Offline zero-dependency Node.js CLI for YC Post-Money SAFE conversions, option pool shuffle, and liquidation waterfalls |
 
 ## Productivity
 

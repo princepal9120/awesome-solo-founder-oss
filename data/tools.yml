@@ -476,6 +476,10 @@ tools:
     repo: https://github.com/documenso/documenso
     category: security
     use: Open-source DocuSign alternative
+  - name: yc-safe-captable-cli
+    repo: https://github.com/hanzili/yc-safe-captable-cli
+    category: security
+    use: Offline zero-dependency Node.js CLI for YC Post-Money SAFE conversions, option pool shuffle, and liquidation waterfalls
 
   - name: Maccy
     repo: https://github.com/p0deje/Maccy

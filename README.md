@@ -345,6 +345,7 @@ Deploy apps, run infrastructure, ship mobile releases, and monitor uptime.
 
 ## Security and legal
 
+- [US LLC State Fees & Formation Prices Dataset](https://github.com/founden-bot/us-llc-formation-services-prices) - Open CC BY 4.0 CSV/JSON dataset and free zero-auth REST/MCP API comparing 50-state US LLC fees and 21 formation services (powering LLCformation.cc).
 Reduce launch risk before users, money, and customer data arrive.
 
 | Tool | Use |

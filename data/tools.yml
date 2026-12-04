@@ -178,6 +178,10 @@ tools:
     repo: https://github.com/zhayujie/CowAgent
     category: ai-agent
     use: AI assistant and agent harness
+  - name: Orkas
+    repo: https://github.com/Orkas-AI/Orkas
+    category: ai-agent
+    use: Desktop AI workspace for coordinating specialist agents on project work, from briefs to editable launch reports and slide decks
   - name: CodeWhale
     repo: https://github.com/Hmbown/CodeWhale
     category: ai-agent

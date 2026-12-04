@@ -345,7 +345,6 @@ Deploy apps, run infrastructure, ship mobile releases, and monitor uptime.
 
 ## Security and legal
 
-- [US LLC State Fees & Formation Prices Dataset](https://github.com/founden-bot/us-llc-formation-services-prices) - Open CC BY 4.0 CSV/JSON dataset and free zero-auth REST/MCP API comparing 50-state US LLC fees and 21 formation services (powering LLCformation.cc).
 Reduce launch risk before users, money, and customer data arrive.
 
 | Tool | Use |
@@ -353,6 +352,7 @@ Reduce launch risk before users, money, and customer data arrive.
 | [Bitwarden Clients](https://github.com/bitwarden/clients) | Password manager clients and CLI |
 | [Trail of Bits skills](https://github.com/trailofbits/skills) | Claude Code security research and audit skills |
 | [Documenso](https://github.com/documenso/documenso) | Open-source DocuSign alternative |
+| [US LLC Formation & State Fees Datasets](https://github.com/founden-bot/us-llc-formation-services-prices) | Open CC BY 4.0 CSV datasets comparing 21 US LLC formation services and [50-state + DC statutory fees](https://github.com/founden-bot/us-state-llc-fees) (Zenodo DOI `10.5281/zenodo.24844656`, free JSON/MCP API at LLCformation.cc) |
 
 ## Productivity
 

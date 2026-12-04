@@ -214,6 +214,7 @@ Use agents to code, test, browse, inspect design, and run product workflows.
 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | Curated MCP server list |
 | [UI-TARS Desktop](https://github.com/bytedance/UI-TARS-desktop) | Open-source multimodal desktop agent stack |
 | [CowAgent](https://github.com/zhayujie/CowAgent) | AI assistant and agent harness |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Desktop AI workspace for coordinating specialist agents on project work, from briefs to editable launch reports and slide decks |
 || [CodeWhale](https://github.com/Hmbown/CodeWhale) | DeepSeek-first agentic coding terminal |
 || [Shiba](https://github.com/princepal9120/shiba) | Self-hosted AI coworker on Cloudflare — agentic coworker that runs alongside your team |
 

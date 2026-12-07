@@ -302,6 +302,7 @@ Create launch demos, shorts, UGC, raw-video edits, and programmatic video assets
 | [ViralCutter](https://github.com/RafaelGodoyEbert/ViralCutter) | Cut long YouTube videos into short clips |
 | [vex](https://github.com/AKMessi/vex) | Terminal AI video editing agent |
 | [VibeFrame](https://github.com/vericontext/vibeframe) | CLI-first, MCP-ready AI-native video editor |
+| [klingai-claude-plugin](https://github.com/klingai-tech/claude-plugin) | MIT MCP plugin and agent skills for generating launch demos, shorts, and 4K product visuals via Kling AI |
 | [OpenMontage](https://github.com/calesthio/OpenMontage) | Agentic video production system |
 | [OpenReelio](https://github.com/openreelio/openreelio) | Prompt-driven AI video editor |
 | [auto-editor](https://github.com/WyattBlue/auto-editor) | Auto-cuts silence and dead space from raw footage |

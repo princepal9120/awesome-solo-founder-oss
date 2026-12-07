@@ -357,6 +357,10 @@ tools:
     repo: https://github.com/vericontext/vibeframe
     category: content-video
     use: CLI-first, MCP-ready AI-native video editor
+  - name: klingai-claude-plugin
+    repo: https://github.com/klingai-tech/claude-plugin
+    category: content-video
+    use: MIT MCP plugin and agent skills for generating launch demos, shorts, and 4K product visuals via Kling AI
   - name: OpenMontage
     repo: https://github.com/calesthio/OpenMontage
     category: content-video

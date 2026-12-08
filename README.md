@@ -216,6 +216,7 @@ Use agents to code, test, browse, inspect design, and run product workflows.
 | [CowAgent](https://github.com/zhayujie/CowAgent) | AI assistant and agent harness |
 || [CodeWhale](https://github.com/Hmbown/CodeWhale) | DeepSeek-first agentic coding terminal |
 || [Shiba](https://github.com/princepal9120/shiba) | Self-hosted AI coworker on Cloudflare — agentic coworker that runs alongside your team |
+| [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) | MIT MCP server and Ed25519 API for virtual Visa/Mastercard cards, travel eSIMs, and 20,000+ gift cards |
 
 Playbook: [agent-assisted product build sprint](playbooks/agent-assisted-product-build-sprint.md)
 

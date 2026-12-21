@@ -361,6 +361,10 @@ tools:
     repo: https://github.com/calesthio/OpenMontage
     category: content-video
     use: Agentic video production system
+  - name: Maestro MCP
+    repo: https://github.com/AceDataCloud/MaestroMCP
+    category: content-video
+    use: Turn a product brief and brand assets into a narrated launch video draft, then revise it by task ID
   - name: OpenReelio
     repo: https://github.com/openreelio/openreelio
     category: content-video

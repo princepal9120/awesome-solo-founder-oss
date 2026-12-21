@@ -303,6 +303,7 @@ Create launch demos, shorts, UGC, raw-video edits, and programmatic video assets
 | [vex](https://github.com/AKMessi/vex) | Terminal AI video editing agent |
 | [VibeFrame](https://github.com/vericontext/vibeframe) | CLI-first, MCP-ready AI-native video editor |
 | [OpenMontage](https://github.com/calesthio/OpenMontage) | Agentic video production system |
+| [Maestro MCP](https://github.com/AceDataCloud/MaestroMCP) | Turn a product brief and brand assets into a narrated launch video draft, then revise it by task ID |
 | [OpenReelio](https://github.com/openreelio/openreelio) | Prompt-driven AI video editor |
 | [auto-editor](https://github.com/WyattBlue/auto-editor) | Auto-cuts silence and dead space from raw footage |
 | [LosslessCut](https://github.com/mifi/lossless-cut) | Lossless video/audio trimming and splitting |

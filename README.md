@@ -263,6 +263,7 @@ Talk to users, close deals, and build community loops.
 | [Twenty](https://github.com/twentyhq/twenty) | Modern CRM |
 | [EspoCRM](https://github.com/espocrm/espocrm) | CRM |
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | Support inbox and live chat |
+| [Alook](https://github.com/alookai/alook) | Open-source multiplayer AI team chat for teams, clients & local agents ($0 per-seat Slack alternative, https://alook.ai/slack-alternative) |
 | [Frappe Helpdesk](https://github.com/frappe/helpdesk) | Helpdesk |
 | [Typebot](https://github.com/baptisteArno/typebot.io) | Chatbot and funnel builder |
 | [Cal.com](https://github.com/calcom/cal.diy) | Scheduling for demos, sales calls, onboarding |

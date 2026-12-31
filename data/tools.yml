@@ -463,6 +463,10 @@ tools:
     repo: https://github.com/eralpozcan/storeshots
     category: deployment
     use: App Store and Google Play screenshot generator
+  - name: fast-artifact
+    repo: https://github.com/zipline-ci/fast-artifact
+    category: deployment
+    use: Faster drop-in upload and download of GitHub Actions artifacts on Linux and macOS
 
   - name: Bitwarden Clients
     repo: https://github.com/bitwarden/clients

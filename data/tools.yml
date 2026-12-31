@@ -466,7 +466,7 @@ tools:
   - name: fast-artifact
     repo: https://github.com/zipline-ci/fast-artifact
     category: deployment
-    use: Faster drop-in upload and download of GitHub Actions artifacts
+    use: Faster drop-in upload and download of GitHub Actions artifacts on Linux and macOS
 
   - name: Bitwarden Clients
     repo: https://github.com/bitwarden/clients

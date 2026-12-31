@@ -342,6 +342,7 @@ Deploy apps, run infrastructure, ship mobile releases, and monitor uptime.
 | [App Store Screenshots Generator](https://github.com/jawwadfirdousi/appstore-screenshots-generator) | App Store screenshot generator |
 | [Appshot](https://github.com/chrisvanbuskirk/appshot) | CLI for App Store screenshots |
 | [Storeshots](https://github.com/eralpozcan/storeshots) | App Store and Google Play screenshot generator |
+| [fast-artifact](https://github.com/zipline-ci/fast-artifact) | Faster drop-in upload and download of GitHub Actions artifacts |
 
 ## Security and legal
 

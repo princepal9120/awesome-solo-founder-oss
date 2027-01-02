@@ -262,6 +262,7 @@ Talk to users, close deals, and build community loops.
 | --- | --- |
 | [Twenty](https://github.com/twentyhq/twenty) | Modern CRM |
 | [EspoCRM](https://github.com/espocrm/espocrm) | CRM |
+| [obop](https://github.com/SpaceCorps/obop) | Turn sales quotes into orders and draft invoices without retyping line items |
 | [Chatwoot](https://github.com/chatwoot/chatwoot) | Support inbox and live chat |
 | [Frappe Helpdesk](https://github.com/frappe/helpdesk) | Helpdesk |
 | [Typebot](https://github.com/baptisteArno/typebot.io) | Chatbot and funnel builder |

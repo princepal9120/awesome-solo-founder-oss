@@ -255,6 +255,10 @@ tools:
     repo: https://github.com/espocrm/espocrm
     category: support
     use: CRM
+  - name: obop
+    repo: https://github.com/SpaceCorps/obop
+    category: support
+    use: Turn sales quotes into orders and draft invoices without retyping line items
   - name: Chatwoot
     repo: https://github.com/chatwoot/chatwoot
     category: support
